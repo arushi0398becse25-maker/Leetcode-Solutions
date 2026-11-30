@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/arushi0398becse25-maker/Leetcode-Solutions/tree/master/0875-koko-eating-bananas) |
 | [1254-number-of-closed-islands](https://github.com/arushi0398becse25-maker/Leetcode-Solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/arushi0398becse25-maker/Leetcode-Solutions/tree/master/1267-count-servers-that-communicate) |
+| [1357-apply-discount-every-n-orders](https://github.com/arushi0398becse25-maker/Leetcode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/arushi0398becse25-maker/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1480-running-sum-of-1d-array](https://github.com/arushi0398becse25-maker/Leetcode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/arushi0398becse25-maker/Leetcode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/arushi0398becse25-maker/Leetcode-Solutions/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/arushi0398becse25-maker/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
+| [1357-apply-discount-every-n-orders](https://github.com/arushi0398becse25-maker/Leetcode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [2747-count-zero-request-servers](https://github.com/arushi0398becse25-maker/Leetcode-Solutions/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/arushi0398becse25-maker/Leetcode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/arushi0398becse25-maker/Leetcode-Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -168,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/arushi0398becse25-maker/Leetcode-Solutions/tree/master/0155-min-stack) |
+| [1357-apply-discount-every-n-orders](https://github.com/arushi0398becse25-maker/Leetcode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 ## Linked List
 |  |
 | ------- |
